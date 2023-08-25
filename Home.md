@@ -1,5 +1,26 @@
 Welcome to the 210 wiki!
 
+Platform
+https://www.paloaltonetworks.com/products/product-selection
+https://www.paloaltonetworks.com/services/support/end-of-life-announcements/hardware-end-of-life-dates
+https://docs.paloaltonetworks.com/compatibility-matrix/vm-series-firewalls/vms-series-hypervisor-support
+https://docs.paloaltonetworks.com/pan-os/11-0/pan-os-release-notes/features-introduced-in-pan-os
+https://live.paloaltonetworks.com/t5/customer-resources/support-pan-os-software-release-guidance/ta-p/258304
+
+Data Plane Connection
+https://docs.paloaltonetworks.com/pan-os/10-2/pan-os-new-features/networking-features/advanced-routing-engine
+https://docs.paloaltonetworks.com/pan-os/10-2/pan-os-networking-admin/advanced-routing/logical-router-overview#id2dc4be06-dd53-48a4-96d8-1b59209908a0
+https://www.youtube.com/watch?v=foGgDs_8Srk
+
+Security Policy
+https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000ClVHCA0
+https://live.paloaltonetworks.com/t5/threat-vulnerability-discussions/block-all-countries-except-two-us-and-india/td-p/196301
+https://live.paloaltonetworks.com/t5/blogs/tips-and-tricks-filtering-the-security-policy/ba-p/163250
+https://live.paloaltonetworks.com/t5/general-articles/tips-amp-tricks-flow-basic-debugging/ta-p/545999
+
+NAT Policy
+https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000ClWBCA0
+
 App-ID
 
 https://applipedia.paloaltonetworks.com/
